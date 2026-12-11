@@ -1,0 +1,5 @@
+# Geofeed for Perspektiva IT ApS (AS204432)
+# Format: RFC 8805 (prefix,country,region,city,postal_code)
+# Example with region/city: 193.242.167.0/24,DK,DK-85,Holbaek,
+193.242.167.0/24,DK,,,
+2a0e:5580::/29,DK,,,
